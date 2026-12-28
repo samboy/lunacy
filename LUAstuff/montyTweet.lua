@@ -1,4 +1,4 @@
-#!/usr/bin/env luncy
+#!/usr/bin/env lunacy
 
 -- The "Monty Hall" problem minmized to fit in a tweet:
 

@@ -1,4 +1,4 @@
-#!/usr/bin/env luncy
+#!/usr/bin/env lunacy
 
 -- A "Monty Hall" variant problem minmized to fit in a tweet.
 -- In this variant, Monty can reveal a goat behind the door 
