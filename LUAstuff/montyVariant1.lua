@@ -17,7 +17,7 @@ p=z(3)
 --# As is the door the player chooses
 c=z(3)
 --# Now, we randomly choose a door which isn’t the prize door
---# 1000 runs to ensure we choose a door besides the prize door
+--# 100 runs to ensure we choose a door besides the prize door
 for t=0,99 do
 r=z(3)
 if r~=p then break end
