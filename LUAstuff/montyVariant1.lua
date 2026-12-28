@@ -29,6 +29,8 @@ if t~=r and t~=c then m=t end
 end
 --# If donkey behind door player chose, move the player’s first choice
 if r==c then
+--# Randomly pick another door until it’s not the door with the donkey
+--# nor the “switch” door (the other possible choice for the player)
 for t=0,99 do
 c=z(3)
 if c~=r and c~=m then break end
@@ -37,8 +39,14 @@ end
 --# Increment win based on stay/switch
 if m==p then s=s+1 end
 if c==p then k=k+1 end
+--# End run. Do another run, up to 1,000 runs
 end
+--# Show wins if stay followed by wins if switch
 print(s,k)
+
+--# Note that in the case where the player chooses the same door that
+--# the donkey is behind, “stay” and “switch” means picking one of the
+--# two doors the player didn’t initially choose.
 
 --[[ The variables:
 k: Number of wins if we keep first choice
