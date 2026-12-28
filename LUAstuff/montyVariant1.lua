@@ -10,15 +10,15 @@ k=0
 s=0
 --# Shortcut to make tweet smaller
 z=math.random
---# 10,000 runs
-for a=0,9999 do
+--# 1,000 runs
+for a=0,999 do
 --# Prize door is one of three doors
 p=z(3)
 --# As is the door the player chooses
 c=z(3)
 --# Now, we randomly choose a door which isn’t the prize door
 --# 1000 runs to ensure we choose a door besides the prize door
-for t=0,999 do
+for t=0,99 do
 r=z(3)
 if r~=p then break end
 end
