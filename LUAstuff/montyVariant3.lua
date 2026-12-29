@@ -4,6 +4,7 @@
 -- In this variant, the revealed door is one of the two doors
 -- the player didn’t choose.  If the revealed door has the
 -- prize behind it, we don’t tally the result.
+-- This is sometimes called the “Monty fall” problem.
 -- Make tweet with `grep -v '#'`
 
 --# Set the wins if keep/switch
