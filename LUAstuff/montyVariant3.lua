@@ -12,7 +12,7 @@ k=0
 s=0
 --# Shortcut to make tweet smaller
 z=math.random
---# 1,000 runs
+--# 10,000 runs
 for a=0,9999 do
 --# Prize door is one of three doors
 p=z(3)
