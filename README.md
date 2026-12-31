@@ -387,6 +387,7 @@ Some other languages based on Lua:
 * https://github.com/leafo/moonscript Lua with Python-like syntax
   (compiles to Lua)
 * https://github.com/DaragonTech/Rulua Lua in Rust (AI written)
+* http://luaj.org/luaj/3.0/README.html Lua in Java
 * https://github.com/kyren/luster Partial Rust implementation
 * https://github.com/yuin/gopher-lua Lua in Go
 * https://github.com/Roblox/luau Lua for Roblox 
